@@ -197,3 +197,6 @@ h1, h2, h3 { font-family: var(--font-heading); line-height: 1.05; text-wrap: bal
   .hero_stage { height: 27rem; }
   .hero_wordmark { bottom: 66%; }
 }
+
+/* Nombre gigante decorativo: se dibuja con CSS para que no cuente como texto de lectura */
+.hero_wordmark::before { content: attr(data-text); }
